@@ -1,0 +1,115 @@
+/* ====== ESTILOS GENERALES ====== */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: #000; /* Negro */
+  color: #fff;
+}
+
+/* ====== CONTENEDOR PRINCIPAL ====== */
+.hero {
+  height: 100vh;
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.7),
+      rgba(0, 0, 0, 0.7)
+    ),
+    url('https://images.alphacoders.com/132/1325025.jpeg'); 
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 60px;
+}
+
+/* ====== TEXTO PRINCIPAL ====== */
+.hero-content {
+  max-width: 600px;
+  animation: fadeIn 1.2s ease-out;
+}
+
+.hero h1 {
+  font-size: 3.8rem;
+  font-weight: 900;
+  margin: 0;
+  text-shadow: 0 0 25px rgba(255, 255, 255, 0.3);
+}
+
+.hero p {
+  font-size: 1.3rem;
+  margin-top: 20px;
+  color: #ccc; /* Grises elegantes */
+  text-shadow: 0 0 10px rgba(0, 0, 0, 0.6);
+}
+
+/* ====== BOTONES ====== */
+.btn {
+  display: inline-block;
+  padding: 12px 32px;
+  margin-top: 35px;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-play {
+  background: #fff;
+  color: #000;
+  font-weight: bold;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
+}
+
+.btn-play:hover {
+  background: #ddd;
+}
+
+.btn-info {
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  border: 1px solid #555;
+  backdrop-filter: blur(5px);
+}
+
+.btn-info:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* ====== NAVBAR ====== */
+.navbar {
+  width: 100%;
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.8), transparent);
+  position: fixed;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: 900;
+  color: white;
+  letter-spacing: 2px;
+}
+
+.nav-links a {
+  margin-left: 25px;
+  color: #ccc;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #fff;
+}
+
+/* ====== ANIMACIONES ====== */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
